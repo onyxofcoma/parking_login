@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자동 로그인 중...</title>
+</head>
+<body onload="document.getElementById('autoLoginForm').submit();">
+    <p style="text-align: center; margin-top: 50px; font-family: sans-serif;">
+        로그인 중입니다. 잠시만 기다려 주세요...
+    </p>
+
+    <!-- action에 실제 충북도청 웹할인 로그인 페이지 전체 URL을 입력하세요 -->
+    <form id="autoLoginForm" action="http://121.188.22.225:8180/login.htm" method="post">
+        <input type="hidden" name="mode" value="">
+        <input type="hidden" name="loginId" value="cb4110">
+        <input type="hidden" name="loginPw" value="1111">
+    </form>
+</body>
+</html>
